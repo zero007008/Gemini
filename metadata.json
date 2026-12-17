@@ -1,0 +1,6 @@
+{
+  "name": "Nameyard",
+  "description": "Search live domain availability, generate brandable domain ideas, and inspect real-time RDAP and DNS records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
